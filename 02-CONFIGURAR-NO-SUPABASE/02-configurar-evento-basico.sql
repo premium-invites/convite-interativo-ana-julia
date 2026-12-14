@@ -5,7 +5,7 @@
 insert into public.rsvp_eventos
  (evento_id,ativo,permitir_alterar,permitir_acompanhantes,max_acompanhantes,exigir_nome_acompanhantes,exigir_parentesco_acompanhantes)
 values
- ('cliente-exemplo-2027',true,true,true,3,true,true)
+ ('ana-julia-15-05-2027',true,true,true,3,true,true)
 on conflict (evento_id) do update set
  ativo=excluded.ativo,
  permitir_alterar=excluded.permitir_alterar,
