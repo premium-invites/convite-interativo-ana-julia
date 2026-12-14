@@ -17,20 +17,20 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Nome da Cliente",
+  nome: "Ana Julia",
   idade: "XV",
-  dataEvento: "2027-07-03T19:30:00-03:00", // ISO com fuso do local do evento
-  local: "Nome do espaço",
+  dataEvento: "2027-05-15T18:00:00-03:00", // ISO com fuso do local do evento
+  local: "",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
-    mensagem: "Olá! Gostaria de confirmar minha presença."
+    numero: "5524999337239", // DDI + DDD + número, APENAS DÍGITOS, ex.: 5588999999999
+    mensagem: "Olá! Gostaria de confirmar minha presença no aniversário da Ana Julia."
   },
-  mapa: "", // URL completa do Google Maps
+  mapa: "https://www.google.com/maps/place/R.+Manoel+T%C3%B4rres,+78+-+Parque+Imperial,+Paraty+-+RJ,+23970-000/@-23.2222425,-44.7183916,19.38z/data=!4m6!3m5!1s0x9d6d206c25e86f:0xa257a4347519c56!8m2!3d-23.2222068!4d-44.717937!16s%2Fg%2F11zxncl9qz?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D", // URL completa do Google Maps
   contatoStudio: {
-    numero: "", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá! Quero conhecer os convites da Premium Invites."
+    numero: "5588988692212", // WhatsApp do estúdio para o pop-up Info
+    mensagem: "Olá! Vim pelo convite da Ana Julia e gostaria conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
@@ -47,7 +47,7 @@ window.CONFIG = {
     pausarMusicaEmSegundoPlano: true,
     retomarMusicaAoVoltar: true,
     preservarEstadoDoConvite: true,
-    repetirAnimacaoAoVoltar: false
+    repetirAnimacaoAoVoltar: true
   },
 
   confirmacao: {
@@ -76,15 +76,15 @@ window.CONFIG = {
   // INFO é SEMPRE ATIVO por padrão e não precisa estar aqui.
   funcionalidades: {
     carta: true,
-    video: false,       // requer assets/video.mp4
-    musica: false,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
+    video: true,       // requer assets/video.mp4
+    musica: true,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
     confirmar: true,
     localizacao: true,
     manual: true,
     dresscode: true,
     presentes: true,
     contagem: false,
-    pix: false
+    pix: true
   },
 
   // 5. ARQUIVOS DAS ARTES (troque-os preservando os nomes para facilitar)
@@ -137,7 +137,7 @@ window.CONFIG = {
 
   // 8. PIX (botão em tela de presentes ou na página principal)
   pix: {
-    chave: "", // somente se funcionalidade pix estiver ativa
+    chave: "22022003713", // somente se funcionalidade pix estiver ativa
     tela: "presentes", // "presentes" ou "principal"
     texto: "Copiar chave Pix"
   },
