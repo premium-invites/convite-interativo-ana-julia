@@ -14,7 +14,7 @@ window.ALBUM_CONFIG = {
   // EDITE O IDENTIFICADOR: exclusivo, até 35 caracteres (a-z, 0-9, hífens).
   // Exemplo: sthefany-29-01-2027. Nunca use barras, acentos ou espaços.
   // Copie exatamente para v_evento em 02-CONFIGURAR-NO-SUPABASE/CRIAR-ALBUM-TESTE.sql.
-  eventoId: "cliente-exemplo-2027",
+  eventoId: "ana-julia-15-05-2027",
 
   // EDITE TEXTOS DESTE ÁLBUM
   evento: {
@@ -45,5 +45,5 @@ window.ALBUM_CONFIG = {
 
   // IMPORTANTE: este modelo é apenas para TESTES enquanto uploads forem anônimos.
   // Não basta desligar o aviso para torná-lo seguro para fotos reais.
-  modoTeste: true
+  modoTeste: false
 };
