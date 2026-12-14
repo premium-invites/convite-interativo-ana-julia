@@ -158,6 +158,8 @@ window.CONFIG = {
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 // Copie estes dois blocos e substitua os correspondentes no config.js.
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+// Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 hotspots: {
   "confirm": {
     "left": 13.35,
@@ -202,26 +204,26 @@ hotspots: {
     "height": 13.5
   },
   "pix": {
-    "left": 23,
-    "top": 80,
-    "width": 54,
-    "height": 7
+    "left": 8.75,
+    "top": 73.76,
+    "width": 81.32,
+    "height": 10.45
   },
   "voltarManual": {
-    "left": 22,
-    "top": 88,
+    "left": 22.79,
+    "top": 86.11,
     "width": 56,
     "height": 7
   },
   "voltarDress": {
-    "left": 22,
-    "top": 88,
+    "left": 22.59,
+    "top": 83.66,
     "width": 56,
     "height": 7
   },
   "voltarPresentes": {
-    "left": 22,
-    "top": 88,
+    "left": 22.79,
+    "top": 89.22,
     "width": 56,
     "height": 7
   },
@@ -251,7 +253,7 @@ hotspots: {
     mostrarVoltar: false,
     mostrarPix: false,
     mostrarContatoInfo: false,
-    mostrarFecharInfo: false
+    mostrarFecharInfo: true
   },
 
   // 12. VISUAL INDIVIDUAL DE CADA BOTÃO (NÃO DESATIVA O CLIQUE)
