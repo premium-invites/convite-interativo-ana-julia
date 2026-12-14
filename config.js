@@ -156,6 +156,8 @@ window.CONFIG = {
   // Nenhuma destas posições precisa ser alterada para os botões Glass automáticos.
   // Copie estes dois blocos e substitua os correspondentes no config.js.
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+// Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 hotspots: {
   "confirm": {
     "left": 13.35,
@@ -224,10 +226,10 @@ hotspots: {
     "height": 7
   },
   "contatoInfo": {
-    "left": 17,
-    "top": 78,
-    "width": 66,
-    "height": 10
+    "left": 38.11,
+    "top": 64.44,
+    "width": 52.3,
+    "height": 8.56
   },
   "fecharInfo": {
     "left": 84,
@@ -270,7 +272,7 @@ hotspots: {
   "voltarDress": "invisivel",
   "voltarPresentes": "invisivel",
   "contatoInfo": "invisivel",
-  "fecharInfo": "invisivel"
+  "fecharInfo": "glass"
 },
   // 13. TEXTOS
   textos: {
